@@ -2,8 +2,7 @@
 <img src="https://kyechan99capsuleloldogmodified.vercel.app/api?type=waving&color=0:818cf8,50:c084fc,100:ff85a1&height=120&section=footer&text=loldog&fontSize=24&fontColor=ffffff&fontAlignY=65&animation=fadeIn" width="100%"/>
 <p align="center">
 
-GET ON SANDBLOX FOR FREE RIGHT NOW!
-https://larpblox.win/
+CREDITS TO <a href="https://github.com/VenomDevX">VenomDevX</a> FOR HIS YML AND HIS PYTHON CODE FOR THE PROFILE YML REPOSITORY, ALL CREDITS OF YML AND THE PYTHON CODE TO HIM.
 
 CREDITS TO <a href="https://github.com/kyechan99">kyechan99</a> FOR HIS CAPSULERENDER, I MODIFIED A BIT OF IT, ALL CREDITS OF HIS CAPSULERENDER TO HIM.
     
