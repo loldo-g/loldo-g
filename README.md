@@ -11,10 +11,15 @@
 <br>
 <br>
 
-about me:
-</a>
-    <a href="https://github.com/loldo-g">
-</a>
+<div align="center">
+
+<h3><code>loldog@github ~ $ ./aboutme.sh</code></h3>
+
+<h1>i'm loldog and i like coffee</h1>
+
+<br>
+<br>
+
 
 CREDITS TO <a href="https://github.com/VenomDevX">VenomDevX</a> FOR HIS YML AND HIS PYTHON CODE FOR THE PROFILE YML REPOSITORY, ALL CREDITS OF YML AND THE PYTHON CODE TO HIM.
 
