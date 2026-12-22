@@ -17,7 +17,9 @@ about me:
 </a>
 
 CREDITS TO <a href="https://github.com/VenomDevX">VenomDevX</a> FOR HIS YML AND HIS PYTHON CODE FOR THE PROFILE YML REPOSITORY, ALL CREDITS OF YML AND THE PYTHON CODE TO HIM.
+
 CREDITS TO <a href="https://github.com/kyechan99">kyechan99</a> FOR HIS CAPSULERENDER, I MODIFIED A BIT OF IT, ALL CREDITS OF HIS CAPSULERENDER TO HIM.
+
 CREDITS TO <a href="https://github.com/yeku">yeku</a> FOR HIS LEGACY PROJECT, I MODIFIED A BIT OF IT, ALL CREDITS OF LEGACY TO HIM.
 #
 <p align="center">Copyright &copy; <a href="https://github.com/loldo-g">loldo-g</a></p>
